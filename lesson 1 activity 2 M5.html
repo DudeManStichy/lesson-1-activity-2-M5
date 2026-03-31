@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Time based concept</h1>
+    <p>Greetings</p>
+    <button onclick="day()">Click for greeting</button>
+    <p id="Scentence"></p>
+    <p id="Greet"></p>
+    <script>
+        function day() {
+            var time = new Date().getHours();
+            var today;
+            if (time < 12) {
+                today = "Good Morning";
+            }
+            else if (time < 18) {
+                today = "Good Afternoon";
+            }
+            else {
+                today = "Good Evening";
+            }
+            document.getElementById("Scentence").innerHTML = "Current Hour is: " + time;
+            document.getElementById("Greet").innerHTML = today;
+        }
+    </script>
+</body>
+</html>
